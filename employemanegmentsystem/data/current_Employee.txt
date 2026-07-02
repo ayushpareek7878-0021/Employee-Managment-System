@@ -1,0 +1,4 @@
+ayush,20,manager,300000,IT,sikar
+gaurav,21,Developer,50000,IT,sikar
+keshav,20,Tester,200000,IT,sikar
+himanshu,19,Accountant,100000,finance,sikar

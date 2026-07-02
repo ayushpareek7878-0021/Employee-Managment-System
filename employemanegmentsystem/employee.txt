@@ -1,0 +1,4 @@
+gaurav,22,developer,3200.0,IT,sikar
+ayush,20,servant,300.0,service,sikar
+sujal,20,service men,3000.0,finance,sikar
+ayush,20,developer,3000.0,IT,sikar
